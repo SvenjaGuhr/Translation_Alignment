@@ -1,0 +1,4 @@
+version,sentences,words,"words, % of original"
+US-English original,6781,59924,100.0
+Cora (human) DE,4336,39346,65.7
+DeepL DE,6759,62120,103.7

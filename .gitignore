@@ -205,3 +205,9 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Copyrighted full texts: never commit
+*.sentences
+*.epub
+princes_secret_baby/data/*.txt
+output_close_reading/

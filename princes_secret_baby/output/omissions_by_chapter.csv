@@ -1,0 +1,16 @@
+chapter,sentences,omitted,words,omitted_words,omitted % (sentences),omitted % (words),% of all omissions,% of novel (sentences)
+Chapter One,630,162,5197,1308,25.7,25.2,6.6,9.3
+Chapter Two,560,166,4625,1267,29.6,27.4,6.8,8.3
+Chapter Three,551,237,4608,1917,43.0,41.6,9.7,8.1
+Chapter Four,351,105,3134,960,29.9,30.6,4.3,5.2
+Chapter Five,418,156,4009,1331,37.3,33.2,6.4,6.2
+Chapter Six,500,155,4090,1325,31.0,32.4,6.3,7.4
+Chapter Seven,461,222,4344,2152,48.2,49.5,9.1,6.8
+Chapter Eight,428,179,3885,1623,41.8,41.8,7.3,6.3
+Chapter Nine,455,83,4113,790,18.2,19.2,3.4,6.7
+Chapter Ten,568,180,5725,1842,31.7,32.2,7.4,8.4
+Chapter Eleven,566,313,5485,2905,55.3,53.0,12.8,8.3
+Chapter Twelve,272,102,2520,951,37.5,37.7,4.2,4.0
+Chapter Thirteen,540,151,4353,1192,28.0,27.4,6.2,8.0
+Chapter Fourteen,481,232,3836,1850,48.2,48.2,9.5,7.1
+Total,6781,2443,59924,21413,36.0,35.7,100.0,100.0
